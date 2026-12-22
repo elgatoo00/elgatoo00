@@ -12,7 +12,9 @@
   <a href="https://tryhackme.com/p/elgatoo"><img src="https://img.shields.io/badge/TryHackMe-25204B?style=for-the-badge" alt="TryHackMe"></a>
   <a href="https://www.root-me.org/tikitiki"><img src="https://img.shields.io/badge/Root--Me-25204B?style=for-the-badge" alt="Root-Me"></a>
 </p>
-
+<p align="center">
+  <b>Recherche une alternance pour septembre 2027</b> dans le cadre d'une <b>licence pro systèmes et réseaux</b>.
+</p>
 ## 🦋 About me
 
 <img src="./assets/mascot-hello.svg" width="230" align="right" alt="Mascotte elfe qui fait un signe de la main">
